@@ -32,7 +32,7 @@ El proyecto está estructurado en N-capas:
 ## Pasos para ejecutar
 1. Clonar el repositorio:
    ``bash
-   git clone https://github.com/tuusuario/product-api.git
+   git clone https://github.com/jose2912/product-api.git
 
 2. Restaurar dependencias:
 dotnet restore
