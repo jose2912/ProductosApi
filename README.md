@@ -1,5 +1,5 @@
 ## 👨‍💻 Autor
-Desarrollado por **José Luis Guzmán Arias**  
+Desarrollado por **Jose Luis Guzman Arias**  
 Evaluación técnica Back End - .NET - 2026
 
 # Product API - Evaluación .NET
