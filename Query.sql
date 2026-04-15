@@ -1,0 +1,7 @@
+SELECT TOP (1000) [ProductId]
+      ,[Name]
+      ,[Status]
+      ,[Stock]
+      ,[Description]
+      ,[Price]
+  FROM [ProductosDb].[dbo].[Products]
