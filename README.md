@@ -1,15 +1,15 @@
-## 👨‍💻 Autor
+## Autor
 Desarrollado por **Jose Luis Guzman Arias**  
-Evaluación técnica Back End - .NET - 2026
+Evaluación técnica Back End
 
 # Product API - Evaluación .NET
 
-## 📌 Descripción
+## Descripción
 Este proyecto implementa un servicio REST API en **.NET Core** para la gestión de productos.  
 Se aplican principios SOLID, Clean Code, y patrones como CQRS, Mediator y Repository.  
 Además, se incluye Swagger para documentación y pruebas unitarias siguiendo TDD.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 - Insertar productos (POST)
 - Actualizar productos (PUT)
 - Obtener producto por ID (GET)
@@ -17,19 +17,19 @@ Además, se incluye Swagger para documentación y pruebas unitarias siguiendo TD
 - Loguear tiempos de respuesta en archivo plano
 - Calcular `FinalPrice` usando descuentos de un servicio externo
 
-## 🛠️ Arquitectura
+## Arquitectura
 El proyecto está estructurado en N-capas:
 - API Layer: Controladores y endpoints.
 - Application Layer: CQRS (Commands & Queries), Mediator, validaciones.
 - Domain Layer: Entidades y lógica de negocio.
 - Infrastructure Layer: Persistencia, repositorios, caché y logging.
 
-## 📦 Requisitos
+## Requisitos
 - .NET 8 SDK
 - Visual Studio 2022 o VS Code
 - SQL Server LocalDB (o persistencia en memoria)
 
-## ▶️ Pasos para ejecutar
+## Pasos para ejecutar
 1. Clonar el repositorio:
    ``bash
    git clone https://github.com/tuusuario/product-api.git
